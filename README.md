@@ -1,6 +1,8 @@
 <img src="assets/header.svg" width="100%" alt="Nirmal Chhodvadiya. Data engineer and developer advocate, former AWS Glue SME at AWS India. Surat, India. Open to full-time, part-time or contract work." />
 
-I've spent 6+ years in cloud and data, including three years on the AWS India Big Data team as an AWS Glue Subject-Matter Expert. I built Credibly's first production data lake as its only engineer, and I run developer communities in Surat on the side. I'm now building **[Swatva](https://swatva.org)**, a free, open-source tool that helps Indian colleges find the personal data they hold before the DPDP Act's duties begin in May 2027. **Available for full-time, part-time or contract work** in DevRel, solutions architecture and data engineering. Remote from Surat, happy to travel.
+I spent three years on the AWS India Big Data team as an AWS Glue Subject-Matter Expert, built Credibly's first production data lake as its only engineer, and run developer communities in Surat on the side.
+
+Now building **[Swatva](https://swatva.org)**, a free, open-source DPDP toolkit for Indian colleges. **Open to full-time, part-time or contract roles** in DevRel, solutions architecture and data engineering. Remote, and willing to travel.
 
 <p>
 <a href="https://nirmalchhodvadiya.in"><img src="https://img.shields.io/badge/Portfolio-nirmalchhodvadiya.in-0F9D8A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
@@ -8,17 +10,16 @@ I've spent 6+ years in cloud and data, including three years on the AWS India Bi
 <a href="https://www.linkedin.com/in/nirmalpatel008/"><img src="https://img.shields.io/badge/LinkedIn-nirmalpatel008-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://www.youtube.com/@nirmalpatel008"><img src="https://img.shields.io/badge/YouTube-nirmalpatel008-E5484D?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
 <a href="https://dev.to/nirmalpatel008"><img src="https://img.shields.io/badge/dev.to-nirmalpatel008-0F172A?style=for-the-badge&logo=devdotto&logoColor=white" alt="dev.to" /></a>
+<a href="https://github.com/sponsors/nirmalpatel008"><img src="https://img.shields.io/badge/Sponsor-GitHub_Sponsors-DB61A2?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor" /></a>
 <a href="mailto:nmchhodvadiya008@gmail.com"><img src="https://img.shields.io/badge/Email-say_hello-E8930C?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://github.com/sponsors/nirmalpatel008"><img src="https://img.shields.io/badge/Sponsor-Swatva-DB61A2?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor" /></a>
 </p>
 
 <br/>
 
 <img src="assets/sec-now.svg" width="100%" alt="01 Now" />
 
-- Building **[Swatva](https://github.com/nirmalpatel008/swatva)**, which scans a college's databases and spreadsheets for Aadhaar, phone numbers, caste, bank details and other personal data, in English, Gujarati and Hindi. It runs on your own machine. [Try it in your browser](https://swatva.org/try.html)
-- Sending fixes to open-source data tools, most recently **Tower** and **LakeSail Sail**
-- Organising the next **AWS User Group Surat** and **Cloud Native Surat** meetups
+- Building **[Swatva](https://swatva.org)** ahead of the DPDP Act's duties in May 2027 and its first college pilot
+- Planning the next **AWS User Group Surat** and **Cloud Native Surat** meetups
 
 <br/>
 
@@ -26,7 +27,8 @@ I've spent 6+ years in cloud and data, including three years on the AWS India Bi
 
 | Project | Contribution | When |
 | :--- | :--- | :--- |
-| [nirmalpatel008/swatva](https://github.com/nirmalpatel008/swatva) | My own project: an open-source personal data scanner for Indian colleges, built for the DPDP Act. Plain Python, with a browser version that runs locally through Pyodide. [swatva.org](https://swatva.org) | 2026 |
+| [swatva](https://github.com/nirmalpatel008/swatva) | My own project: a free, open-source tool that finds personal data in the databases and spreadsheets Indian colleges keep, ahead of the DPDP Act's duties in May 2027. Runs on the organisation's own machine, in the browser or from Python, and reads Gujarati and Hindi column names. RNGPIT's IT Department has confirmed in writing that it wants to pilot it in 2027. [swatva.org](https://swatva.org) | Nov 2026 |
+| [how-data-moves-on-aws](https://github.com/nirmalpatel008/how-data-moves-on-aws) | My own repo: demo for my PPSU talk, a canteen-orders data pipeline built with S3, Glue and Athena | Nov 2026 |
 | [tower/tower-cli](https://github.com/tower/tower-cli) | [#381](https://github.com/tower/tower-cli/pull/381) Fix for qualified table name namespaces | Nov 2026 |
 | [lakehq/sail](https://github.com/lakehq/sail) | [#2977](https://github.com/lakehq/sail/pull/2977) Fix for AWS Glue views | Nov 2026 |
 | [galaxy-io/filament](https://github.com/galaxy-io/filament) | Issues [#611](https://github.com/galaxy-io/filament/issues/611), [#612](https://github.com/galaxy-io/filament/issues/612), [#613](https://github.com/galaxy-io/filament/issues/613) from a hands-on Filament vs AWS DMS test. #611 was fixed in #615. | Oct 2026 |
@@ -72,7 +74,9 @@ I've spent 6+ years in cloud and data, including three years on the AWS India Bi
 
 **2026**
 
-- **CloudSpark Challenge, RNGPIT** · Nov 2026. Hands-on AWS session for computer engineering students, online.
+- **AWS Student Community Day, Parul University, Vadodara** · Dec 2026. Led the Data Engineering & Cloud Analytics workshop track. [Post](https://lnkd.in/p/dXyCZvYR)
+- **Student Community Day, PPSU, Surat** · Nov 2026. How Data Moves on AWS. [Event](https://aws-scd-ppsu.vercel.app/#speakers) · [Demo repo](https://github.com/nirmalpatel008/how-data-moves-on-aws)
+- **CloudSpark Challenge, RNGPIT** · Nov 2026. Expert session for first and second year computer engineering students.
 - **AWS Community Day Surat 2026** · Oct 2026. Opened Surat's first AWS Community Day as an organiser. [Event site](https://acd26.awsugsurat.com/) · [Recap](https://lnkd.in/p/d5BSdkVc)
 - **Cloud security on AWS, SVNIT Surat** · Oct 2026. Session for students at Sardar Vallabhbhai National Institute of Technology.
 - **AWS hands-on workshop, Auro University** · Sep 2026.
@@ -98,11 +102,17 @@ Full history on [nirmalchhodvadiya.in](https://nirmalchhodvadiya.in/#timeline).
 
 I'm one of the organisers of **[AWS User Group Surat](https://www.meetup.com/surat-aws-user-group/)**. The group existed before I joined it. I first walked in as an attendee, before I had a job in cloud, and years later ended up helping run it alongside co-organisers and a volunteer crew who handle the venues, the registration desk and everything else that makes an event happen.
 
-- 4,000+ members on Meetup and 2,000+ followers on LinkedIn
+- 4,400 members on Meetup and 2,000+ followers on LinkedIn
 - Monthly meetups, averaging around 70 RSVPs
+- **AWS re:Invent 2026 Watch & Build Party** in Surat, 30 Nov and 1 Dec: live streams, a Builder Center walkthrough, tech quizzes and raffles. [Day 1](https://www.meetup.com/surat-aws-user-group/events/317424616/) · [Day 2](https://www.meetup.com/surat-aws-user-group/events/317548579/) · [Write-up](https://builder.aws.com/content/3NBYJRYW1frg5CQImZPNqix91lO/aws-reinvent-2026-watch-and-build-party-in-surat-two-days-of-launches-quizzes-and-a-big-week-for-our-community)
 - **[AWS Community Day Surat 2026](https://acd26.awsugsurat.com/)**, Surat's first, with 500+ registrations. I'm listed in the core team as AWS UG Surat Lead.
 
-Also co-organiser of **[Cloud Native Surat](https://ocgroups.dev/cncf/group/ce7dvxw)** (CNCF), **[Stripe Community Builder for Surat](https://www.stripecommunity.com/home/clubs/surat/overview)**, and AWS Community Builder in 2021 (Networking and Content Delivery).
+Also co-organiser of **[Cloud Native Surat](https://ocgroups.dev/cncf/group/ce7dvxw)** (CNCF), where I hosted the [Dec 2026 meetup](https://ocgroups.dev/cncf/group/ce7dvxw/event/yxf5xnx) with 40 attendees, **[Stripe Community Builder for Surat](https://www.stripecommunity.com/home/clubs/surat/overview)**, and AWS Community Builder in 2021 (Networking and Content Delivery).
+
+**Recognition at re:Invent 2026** ([post](https://lnkd.in/p/ddt6SyCG))
+
+- AWS User Group Surat nominated for **AWS User Group of the Year**
+- Personally nominated in the **AWS APJC Community Awards**, in categories including Customer Obsession and Insist on the Highest Standards
 
 <br/>
 
@@ -114,6 +124,7 @@ Industry expert lectures for the MCA Cloud Computing course at R.N.G. Patel Inst
 
 <img src="assets/sec-writing.svg" width="100%" alt="07 Writing and video" />
 
+- **[AWS re:Invent 2026 Watch & Build Party in Surat: Two Days of Launches, Quizzes and a Big Week for Our Community](https://builder.aws.com/content/3NBYJRYW1frg5CQImZPNqix91lO/aws-reinvent-2026-watch-and-build-party-in-surat-two-days-of-launches-quizzes-and-a-big-week-for-our-community)** AWS Builder Center, Dec 2026.
 - **[How do I troubleshoot the "Unable to execute HTTP request... connect timed out" error in AWS Glue?](https://repost.aws/knowledge-center/glue-connect-time-out-error)** AWS Knowledge Center, written while I was at AWS India.
 - **[Building near real-time data pipelines with AWS DMS (full load + CDC)](https://builder.aws.com/content/3D1dYOYynMHfhqiIRoEYV89LgSH/building-near-real-time-data-pipelines-with-aws-dms-full-load-cdc)** AWS Builder Center, the written version of my Summit 2026 talk.
 - **Tutorials on dev.to:** [Auditing three clouds without writing three scripts](https://dev.to/nirmalpatel008/auditing-three-clouds-without-writing-three-scripts-5fhc) · [Query before you mutate](https://dev.to/nirmalpatel008/query-before-you-mutate-how-agents-should-touch-your-infrastructure-1h25) · [Continuous cloud audit in CI/CD](https://dev.to/nirmalpatel008/add-continuous-cloud-audit-to-your-cicd-in-ten-minutes-4nk2) · [Declarative cloud stacks in SQL](https://dev.to/nirmalpatel008/declarative-cloud-stacks-in-sql-an-intro-to-stackql-deploy-41i) · [One manifest, two clouds](https://dev.to/nirmalpatel008/one-manifest-two-clouds-multi-cloud-infrastructure-with-stackql-deploy-358j)
@@ -143,7 +154,7 @@ Industry expert lectures for the MCA Cloud Computing course at R.N.G. Patel Inst
 1. [AWS Certified Data Engineer – Associate (DEA-C01)](https://www.linkedin.com/posts/nirmalpatel008_aws-certified-data-engineer-associate-was-activity-7456623145626554368-KViM), May 2026
 2. [AWS Glue Subject-Matter Expert](https://www.credly.com/badges/80f50295-a58e-4ff7-991e-c321e300dd54/public_url), Sep 2024
 3. [AWS Certified Cloud Practitioner](https://www.credly.com/badges/ef4893d6-99f8-41cf-b0c4-421c6292950a/public_url), Jul 2021
-4. [AWS Certified Solutions Architect – Associate](https://www.credly.com/badges/9fd8b856-a070-436a-ba1c-ba55ebf62682/public_url), Jul 2021
+4. [AWS Certified Solutions Architect – Associate](https://www.credly.com/badges/9fd8b856-a070-436a-ba1c-ba55ebf62682/public_url), Jul 2021 (expired)
 
 B.E. Computer Engineering, R.N.G. Patel Institute of Technology, Bardoli, 2016 to 2020, CGPA 8.66/10.
 
@@ -182,7 +193,5 @@ CDC with DMS, Glue and PySpark ETL, Iceberg and Athena on S3, all in infrastruct
 <img src="assets/sec-contact.svg" width="100%" alt="11 Get in touch" />
 
 Email is the fastest: [nmchhodvadiya008@gmail.com](mailto:nmchhodvadiya008@gmail.com)
-
-To support my open-source work, including Swatva, you can [sponsor me on GitHub](https://github.com/sponsors/nirmalpatel008).
 
 If you're in or near Surat, come to a meetup and say hello.
