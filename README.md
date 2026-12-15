@@ -1,6 +1,6 @@
-<img src="assets/header.svg" width="100%" alt="Nirmal Chhodvadiya. Data engineer and developer advocate, former AWS Glue SME at AWS India. Surat, India. Open to full-time, part-time or contract work." />
+<img src="assets/header.svg" width="100%" alt="Nirmal Chhodvadiya. Data engineer and developer advocate, former AWS Glue SME at AWS India. Surat, India. Building Swatva. Open to full-time, part-time or contract work." />
 
-I spent three years on the AWS India Big Data team as an AWS Glue Subject-Matter Expert, built Credibly's first production data lake as its only engineer, and run developer communities in Surat on the side.
+Data engineer and developer advocate with 6+ years in cloud and data. I spent three years on the AWS India Big Data team as an AWS Glue Subject-Matter Expert, built Credibly's first production data lake as its only engineer, and run developer communities in Surat on the side.
 
 Now building **[Swatva](https://swatva.org)**, a free, open-source DPDP toolkit for Indian colleges. **Open to full-time, part-time or contract roles** in DevRel, solutions architecture and data engineering. Remote, and willing to travel.
 
