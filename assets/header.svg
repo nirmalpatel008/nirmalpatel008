@@ -10,9 +10,9 @@
 <text x="62" y="146" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="64" font-weight="700" fill="#F8FAFC" letter-spacing="-1">Nirmal Chhodvadiya</text>
 <text x="64" y="192" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" fill="#CBD5E1">Data engineer and developer advocate  ·  Former AWS Glue SME at AWS India</text>
 <g transform="translate(64,224)">
- <rect width="440" height="36" rx="18" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.12"/>
+ <rect width="610" height="36" rx="18" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.12"/>
  <circle cx="22" cy="18" r="6" fill="#34D399"><animate attributeName="r" values="5;7;5" dur="2.4s" repeatCount="indefinite"/><animate attributeName="fill-opacity" values="1;0.55;1" dur="2.4s" repeatCount="indefinite"/></circle>
- <text x="40" y="24" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#E2E8F0">Open to full-time, part-time or contract work</text>
+ <text x="40" y="24" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#E2E8F0">Building Swatva  ·  Open to full-time, part-time or contract work</text>
 </g>
 <g transform="translate(0,294)">
  <rect x="0" width="240" height="6" fill="#0F9D8A"/><rect x="240" width="240" height="6" fill="#0B84C6"/><rect x="480" width="240" height="6" fill="#5B5BD6"/><rect x="720" width="240" height="6" fill="#E5484D"/><rect x="960" width="240" height="6" fill="#E8930C"/>
